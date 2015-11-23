@@ -1,3 +1,5 @@
+[[images/awag-authors-logos.png]]
+
 ## Welcome to the AWAG system GitHub Wiki!
 
 The Animal Welfare Assessment Grid (AWAG) system is the result of collaboration between Public Health England and Surrey University Veterinary School.
