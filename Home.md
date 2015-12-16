@@ -6,10 +6,16 @@ The Animal Welfare Assessment Grid (AWAG) system is the result of collaboration 
 
 The purpose of this Wiki is to provide technical information about the system.
 
-If you would like to learn about the research that has motivated the creation of AWAG, please browse to the Surrey University Veterinary School project website (link here).
+If you would like to learn about the research that has motivated the creation of AWAG software, please refer to the following publication:
 
-#### Current state:
-AWAG is still being worked on. As soon as we decide it is ready to be published, we will make the code available here and add more information. Watch this space!
+_Wolfensohn SE, Sharpe S, Hall I, Lawrence S, Kitchen S, Dennis M. (2015) 'Refinement of welfare through development of a quantitative system for assessment of lifetime experience'. Animal Welfare, 24, pp. 139-149._
+
+#### Current status:
+Version 1 of the software is now available to download from this repository.
+
+Installation and user guides can be found in the documentation section.
+
+Whilst Version 1 is a fully functional release of the software, development is still ongoing. This release uses Active Directory authentication for system logins, though basic system user authentication is also available.  Full Access Control List functionality and a user management module will be included in the next release.
 
 #### Technical description of the system:
 AWAG is a three-tier computer application with client and server communicating over HTTP using JSON to exchange data.
