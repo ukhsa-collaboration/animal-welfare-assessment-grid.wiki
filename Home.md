@@ -11,7 +11,7 @@ If you would like to learn about the research that has motivated the creation of
 _Wolfensohn SE, Sharpe S, Hall I, Lawrence S, Kitchen S, Dennis M. (2015) 'Refinement of welfare through development of a quantitative system for assessment of lifetime experience'. Animal Welfare, 24, pp. 139-149._
 
 #### Current status:
-Version 2 of the software is now available to download from this repository.
+Version 3 of the software is now available to download from this repository.
 
 Installation and user guides can be found in the documentation section.
 
