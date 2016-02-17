@@ -11,11 +11,13 @@ If you would like to learn about the research that has motivated the creation of
 _Wolfensohn SE, Sharpe S, Hall I, Lawrence S, Kitchen S, Dennis M. (2015) 'Refinement of welfare through development of a quantitative system for assessment of lifetime experience'. Animal Welfare, 24, pp. 139-149._
 
 #### Current status:
-Version 3 of the software is now available to download from this repository.
+Version 4 of the software is now available to download from this repository.
 
 Installation and user guides can be found in the documentation section.
 
-Whilst this version is a fully functional release of the software, development is still ongoing. This release uses Active Directory authentication for system logins, though basic system user authentication is also available.  Full Access Control List functionality and a user management module will be included in the next release.
+There is also a document explaining how to upgrade from version 3 to 4.
+
+Whilst this version is a fully functional release of the software, development is still ongoing.
 
 #### Technical description of the system:
 AWAG is a three-tier computer application with client and server communicating over HTTP using JSON to exchange data.
