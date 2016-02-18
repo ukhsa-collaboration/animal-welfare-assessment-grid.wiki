@@ -13,6 +13,8 @@ _Wolfensohn SE, Sharpe S, Hall I, Lawrence S, Kitchen S, Dennis M. (2015) 'Refin
 #### Current status:
 Version 4 of the software is now available to download from this repository.
 
+[Releases page](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/releases)
+
 Installation and user guides can be found in the documentation section.
 
 There is also a document explaining how to upgrade from version 3 to 4.
