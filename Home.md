@@ -2,7 +2,7 @@
 
 ## Welcome to the AWAG system GitHub Wiki!
 
-The Animal Welfare Assessment Grid (AWAG) system is the result of collaboration between Public Health England and Surrey University Veterinary School.
+The Animal Welfare Assessment Grid (AWAG) system is the result of collaboration between Public Health England (PHE) and Surrey University Veterinary School.
 
 The purpose of this Wiki is to provide technical information about the system.
 
@@ -14,6 +14,8 @@ _Wolfensohn SE, Sharpe S, Hall I, Lawrence S, Kitchen S, Dennis M. (2015) 'Refin
 Version 4 of the software is now available to download from this repository.
 
 [Releases page](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/releases)
+
+PLEASE NOTE: The AWAG system is a an 'enterprise' application designed for use in a multi-user environment. It is designed to run on a server with users accessing it via a web browser on their PC, laptop or mobile device. As such, it requires someone with technical knowledge to install and configure, this would usually be someone from an organisation's IT department. If you would like to try the system before installing the full version please contact awag@phe.org.uk to request access to an evaluation version hosted by PHE.
 
 Installation and user guides can be found in the documentation section.
 
