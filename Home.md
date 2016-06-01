@@ -1,6 +1,6 @@
 [[images/awag-authors-logos.png]]
 
-## Welcome to the AWAG system GitHub Wiki!
+### Welcome to the AWAG system GitHub Wiki!
 
 The Animal Welfare Assessment Grid (AWAG) system is the result of collaboration between Public Health England (PHE) and Surrey University Veterinary School.
 
@@ -8,9 +8,13 @@ The purpose of this Wiki is to provide technical information about the AWAG soft
 
 _Wolfensohn SE, Sharpe S, Hall I, Lawrence S, Kitchen S, Dennis M. (2015) 'Refinement of welfare through development of a quantitative system for assessment of lifetime experience'. Animal Welfare, 24, pp. 139-149._
 
+***
+
 #### Background
 
 Development of the AWAG software started in 2014 with the aim of producing a tool that could be used to help implement the matrix-based animal welfare assessment system described in the paper above.  In order to support the wider adoption of this approach, the software has been made available to the wider community via this GitHub page.
+
+***
 
 #### Use
 
@@ -18,17 +22,19 @@ The AWAG software is an open source project freely available for anyone to downl
 
 PLEASE NOTE: The AWAG system is an 'enterprise' application designed for use in a multi-user environment. It is designed to run on a server with users accessing it via a web browser on their PC, laptop or mobile device. As such, it requires someone with technical knowledge to install and configure. This would usually be someone from an organisation's IT department. If you would like to try the system before installing the full version please contact awag@phe.org.uk to request access to an evaluation version hosted by PHE.
 
+***
+
 #### Current Status
 
 Version 4 of the software is now available to download from this repository:
 
 [Releases page](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/releases)
 
-Installation and user guides can be found in the documentation section.
-
-There is also a document explaining how to upgrade from version 3 to 4.
+Installation and user guides can be found in the documentation section. There is also a document explaining how to upgrade from version 3 to 4.
 
 Whilst this version is a fully functional release of the software, development is still ongoing.  If you have any questions related to the software please email awag@phe.gov.uk
+
+***
 
 #### Future development and road map
 
@@ -43,6 +49,7 @@ Since delivery of the initial release, ongoing development of the AWAG software 
 * Assessment factor scoring guidance
 * Comparison of assessment data
 
+***
 
 #### Technical description of the system:
 AWAG is a three-tier computer application with client and server communicating over HTTP using JSON to exchange data.
