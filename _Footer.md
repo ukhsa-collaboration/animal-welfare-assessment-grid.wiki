@@ -1,1 +1,1 @@
-Contact Us: awag@phe.gov.uk
+Contact: awag@phe.gov.uk
