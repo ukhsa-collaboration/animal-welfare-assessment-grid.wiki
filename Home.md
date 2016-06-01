@@ -10,11 +10,15 @@ _Wolfensohn SE, Sharpe S, Hall I, Lawrence S, Kitchen S, Dennis M. (2015) 'Refin
 
 #### Background
 
-Development of the AWAG software started in 2014 with the aim of producing a tool that could be used to help implement the matrix-based animal welfare assessment system as described in the paper above.  In order to support the wider adoption of this approach, the software was made available to the wider community via this GitHub page.
+Development of the AWAG software started in 2014 with the aim of producing a tool that could be used to help implement the matrix-based animal welfare assessment system described in the paper above.  In order to support the wider adoption of this approach, the software has been made available to the wider community via this GitHub page.
 
 #### Use
 
-The AWAG software is an open source project freely available for anyone to download and use.  In return, it is hoped that those using the software will provide feedback and ideas to help improve and develop the software further. 
+The AWAG software is an open source project freely available for anyone to download and use.  In return, it is hoped that those using the software will provide feedback and ideas to help improve the software and develop it further. 
+
+PLEASE NOTE: The AWAG system is an 'enterprise' application designed for use in a multi-user environment. It is designed to run on a server with users accessing it via a web browser on their PC, laptop or mobile device. As such, it requires someone with technical knowledge to install and configure. This would usually be someone from an organisation's IT department. If you would like to try the system before installing the full version please contact awag@phe.org.uk to request access to an evaluation version hosted by PHE.
+
+#### Current Status
 
 Version 4 of the software is now available to download from this repository:
 
@@ -25,8 +29,6 @@ Installation and user guides can be found in the documentation section.
 There is also a document explaining how to upgrade from version 3 to 4.
 
 Whilst this version is a fully functional release of the software, development is still ongoing.  If you have any questions related to the software please email awag@phe.gov.uk
-
-PLEASE NOTE: The AWAG system is an 'enterprise' application designed for use in a multi-user environment. It is designed to run on a server with users accessing it via a web browser on their PC, laptop or mobile device. As such, it requires someone with technical knowledge to install and configure. This would usually be someone from an organisation's IT department. If you would like to try the system before installing the full version please contact awag@phe.org.uk to request access to an evaluation version hosted by PHE.
 
 #### Future development and road map
 
