@@ -61,3 +61,10 @@ Data is stored in a relational database (PostgreSQL v9.3) using ORM to map to th
 The system has been designed to provide both user authentication and authorisation. User authentication is currently provided by connecting to an LDAP-enabled directory. Authorization will use a custom, built-in Access Control List mechanism.
 
 The user interface is web-based and has been built using the AngularJS and Bootstrap frameworks. Once completed, the system will allow quick data entry and visual analysis with the aid of various charts.
+
+#### Get involved
+ 
+To share your ideas or feedback
+
+[Submit an issue](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/issues)
+E-mail: awag@phe.gov.uk
