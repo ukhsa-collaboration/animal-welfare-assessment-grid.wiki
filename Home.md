@@ -62,9 +62,12 @@ The system has been designed to provide both user authentication and authorisati
 
 The user interface is web-based and has been built using the AngularJS and Bootstrap frameworks. Once completed, the system will allow quick data entry and visual analysis with the aid of various charts.
 
-#### Get involved
- 
-To share your ideas or feedback
+***
 
-[Submit an issue](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/issues)
-E-mail: awag@phe.gov.uk
+#### Get involved
+
+The AWAG team welcomes contributions from the wider community to help shape the future development of the software. You can share your ideas, feedback and questions using one of the following channels:
+
+To report a bug, suggest an enhancement, request help or ask any other question use the [GitHub issue tracker](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/issues)
+
+Or alternatively you can email the team directly on: awag@phe.gov.uk
