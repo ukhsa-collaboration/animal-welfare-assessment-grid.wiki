@@ -4,24 +4,43 @@
 
 The Animal Welfare Assessment Grid (AWAG) system is the result of collaboration between Public Health England (PHE) and Surrey University Veterinary School.
 
-The purpose of this Wiki is to provide technical information about the system.
-
-If you would like to learn about the research that has motivated the creation of AWAG software, please refer to the following publication:
+The purpose of this Wiki is to provide technical information about the AWAG software system.  If you would like to learn about the research that motivated the creation of the AWAG software, please refer to the following publication:
 
 _Wolfensohn SE, Sharpe S, Hall I, Lawrence S, Kitchen S, Dennis M. (2015) 'Refinement of welfare through development of a quantitative system for assessment of lifetime experience'. Animal Welfare, 24, pp. 139-149._
 
-#### Current status:
-Version 4 of the software is now available to download from this repository.
+#### Background
+
+Development of the AWAG software started in 2014 with the aim of producing a tool that could be used to help implement the matrix-based animal welfare assessment system as described in the paper above.  In order to support the wider adoption of this approach, the software was made available to the wider community via this GitHub page.
+
+#### Use
+
+The AWAG software is an open source project freely available for anyone to download and use.  In return, it is hoped that those using the software will provide feedback and ideas to help improve and develop the software further. 
+
+Version 4 of the software is now available to download from this repository:
 
 [Releases page](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/releases)
-
-PLEASE NOTE: The AWAG system is a an 'enterprise' application designed for use in a multi-user environment. It is designed to run on a server with users accessing it via a web browser on their PC, laptop or mobile device. As such, it requires someone with technical knowledge to install and configure, this would usually be someone from an organisation's IT department. If you would like to try the system before installing the full version please contact awag@phe.org.uk to request access to an evaluation version hosted by PHE.
 
 Installation and user guides can be found in the documentation section.
 
 There is also a document explaining how to upgrade from version 3 to 4.
 
-Whilst this version is a fully functional release of the software, development is still ongoing.
+Whilst this version is a fully functional release of the software, development is still ongoing.  If you have any questions related to the software please email awag@phe.gov.uk
+
+PLEASE NOTE: The AWAG system is an 'enterprise' application designed for use in a multi-user environment. It is designed to run on a server with users accessing it via a web browser on their PC, laptop or mobile device. As such, it requires someone with technical knowledge to install and configure. This would usually be someone from an organisation's IT department. If you would like to try the system before installing the full version please contact awag@phe.org.uk to request access to an evaluation version hosted by PHE.
+
+#### Future development and road map
+
+Since delivery of the initial release, ongoing development of the AWAG software is dependent on further funding becoming available or contributions from other developers in the community.  PHE has received some funding to continue development in 2016/17, this will be used to address the following priorities as suggested by the current user base:
+
+* Data export
+* Data import
+* Improved search that will show all available animals, assessment reasons, etc.
+* Ability to sort existing assessment search results
+* Assessment template export and import
+* Functionality to speed up assessment data entry
+* Assessment factor scoring guidance
+* Comparison of assessment data
+
 
 #### Technical description of the system:
 AWAG is a three-tier computer application with client and server communicating over HTTP using JSON to exchange data.
