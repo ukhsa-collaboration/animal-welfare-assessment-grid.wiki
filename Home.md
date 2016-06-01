@@ -38,7 +38,7 @@ Whilst this version is a fully functional release of the software, development i
 
 #### Future development and road map
 
-Since delivery of the initial release, ongoing development of the AWAG software is dependent on further funding becoming available or contributions from other developers in the community.  PHE has received some funding to continue development in 2016/17. Following a review of outstanding features and feedback from the current user base, this will be used to address the following priorities:
+Since delivery of the initial release, ongoing development of the AWAG software is dependent on further funding becoming available or contributions from other developers in the community.  PHE has received some funding to continue development in 2016/17, this will be used to address the following priorities based on feedback from the current user base:
 
 * Data export
 * Data import
