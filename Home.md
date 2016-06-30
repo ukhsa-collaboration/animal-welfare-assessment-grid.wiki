@@ -26,11 +26,11 @@ PLEASE NOTE: The AWAG system is an 'enterprise' application designed for use in 
 
 #### Current Status
 
-Version 4 of the software is now available to download from this repository:
+Version 5 of the software is now available to download from this repository:
 
 [Releases page](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/releases)
 
-Installation and user guides can be found in the documentation section. There is also a document explaining how to upgrade from version 3 to 4.
+Installation and user guides can be found in the documentation section. There is also a document explaining how to upgrade from version 4 to 5.
 
 Whilst this version is a fully functional release of the software, development is still ongoing.  If you have any questions related to the software please email awag@phe.gov.uk
 
@@ -40,7 +40,6 @@ Whilst this version is a fully functional release of the software, development i
 
 Since delivery of the initial release, ongoing development of the AWAG software is dependent on further funding becoming available or contributions from other developers in the community.  PHE has received some funding to continue development in 2016/17, this will be used to address the following priorities based on feedback from the current user base:
 
-* Data export
 * Data import
 * Improved search that will show all available animals, assessment reasons, etc.
 * Ability to sort existing assessment search results
