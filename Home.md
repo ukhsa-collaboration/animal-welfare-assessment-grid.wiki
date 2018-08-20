@@ -20,7 +20,7 @@ Development of the AWAG software started in 2014 with the aim of producing a too
 
 The AWAG software is an open source project freely available for anyone to download and use.  In return, it is hoped that those using the software will provide feedback and ideas to help improve the software and develop it further. 
 
-PLEASE NOTE: The AWAG system is an 'enterprise' application designed for use in a multi-user environment. It is designed to run on a server with users accessing it via a web browser on their PC, laptop or mobile device. As such, it requires someone with technical knowledge to install and configure. This would usually be someone from an organisation's IT department. If you would like to try the system before installing the full version please contact awag@phe.org.uk to request access to an evaluation version hosted by PHE.
+PLEASE NOTE: The AWAG system is an 'enterprise' application designed for use in a multi-user environment. It is designed to run on a server with users accessing it via a web browser on their PC, laptop or mobile device. As such, it requires someone with technical knowledge to install and configure. This would usually be someone from an organisation's IT department.
 
 ***
 
@@ -38,15 +38,12 @@ Whilst this version is a fully functional release of the software, development i
 
 #### Future development and road map
 
-Since delivery of the initial release, ongoing development of the AWAG software is dependent on further funding becoming available or contributions from other developers in the community.  PHE has received some funding to continue development in 2016/17, this will be used to address the following priorities based on feedback from the current user base:
+Since delivery of the initial release, ongoing development of the AWAG software is dependent on further funding becoming available or contributions from other developers in the community. In spring 2018 the project was awarded funding from the NC3Rs as part of their [CRACK IT funding](https://www.nc3rs.org.uk/development-and-evaluation-animal-welfare-assessment-grid-awag) programme.  The funded project will run until July 2019 and aims to develop the tool by:
 
-* Data import
-* Improved search that will show all available animals, assessment reasons, etc.
-* Ability to sort existing assessment search results
-* Assessment template export and import
-* Functionality to speed up assessment data entry
-* Assessment factor scoring guidance
-* Comparison of assessment data
+* Improving the ease of installation and setup of the software, making it more accessible for individual users and small companies.
+* Updating the user interface to ensure maximum usability and an intuitive, user friendly layout.
+* Streamlining the data entry to ensure it is quick and easy to upload data from large studies, by incorporating bulk import of data and enabling bulk entry for groups within studies.
+* Exploiting the interoperability of the system to enable interaction with existing animal information management systems to avoid users duplicating the data input on other systems.
 
 ***
 
