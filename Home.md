@@ -38,7 +38,7 @@ Whilst this version is a fully functional release of the software, development i
 
 #### Future development and road map
 
-Since delivery of the initial release, ongoing development of the AWAG software is dependent on further funding becoming available or contributions from other developers in the community. In spring 2018 the project was awarded funding from the NC3Rs as part of their [CRACK IT funding](https://www.nc3rs.org.uk/development-and-evaluation-animal-welfare-assessment-grid-awag) programme.  The funded project will run until July 2019 and aims to develop the tool by:
+Since delivery of the initial release, ongoing development of the AWAG software is dependent on further funding becoming available or contributions from other developers in the community. In 2018 the project was awarded funding from the NC3Rs as part of their [CRACK IT funding](https://www.nc3rs.org.uk/development-and-evaluation-animal-welfare-assessment-grid-awag) programme.  The funded project will run until December 2019 and aims to develop the tool by:
 
 * Improving the ease of installation and setup of the software, making it more accessible for individual users and small companies.
 * Updating the user interface to ensure maximum usability and an intuitive, user friendly layout.
