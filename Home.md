@@ -26,24 +26,26 @@ PLEASE NOTE: The AWAG system is an 'enterprise' application designed for use in 
 
 #### Current Status
 
-Version 5 of the software is now available to download from this repository:
+Version 6 of the software, largely funded by a grant received from the NC3Rs, is now available to download from this repository:
 
 [Releases page](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/releases)
 
 Installation and user guides can be found in the documentation section. There is also a document explaining how to upgrade from version 4 to 5 and from version 5 to 6.
 
-Whilst this version is a fully functional release of the software, development is still ongoing.  If you have any questions related to the software please email awag@phe.gov.uk
+If you have any questions related to the software please email awag@phe.gov.uk
 
 ***
 
 #### Future development and road map
 
-Since delivery of the initial release, ongoing development of the AWAG software is dependent on further funding becoming available or contributions from other developers in the community. In 2018 the project was awarded funding from the NC3Rs as part of their [CRACK IT funding](https://www.nc3rs.org.uk/development-and-evaluation-animal-welfare-assessment-grid-awag) programme.  The funded project will run until December 2019 and aims to develop the tool by:
+Since delivery of the initial release, ongoing development of the AWAG software is dependent on further funding becoming available or contributions from other developers in the community. In 2018 the project was awarded funding from the NC3Rs as part of their [CRACK IT funding](https://www.nc3rs.org.uk/development-and-evaluation-animal-welfare-assessment-grid-awag) programme.  The funded project completed in January 2020 and developed the tool by:
 
 * Improving the ease of installation and setup of the software, making it more accessible for individual users and small companies.
 * Updating the user interface to ensure maximum usability and an intuitive, user friendly layout.
 * Streamlining the data entry to ensure it is quick and easy to upload data from large studies, by incorporating bulk import of data and enabling bulk entry for groups within studies.
 * Exploiting the interoperability of the system to enable interaction with existing animal information management systems to avoid users duplicating the data input on other systems.
+
+We continue to seek further funding opportunities to help maintain the software and disseminate the new version more widely.  
 
 ***
 
