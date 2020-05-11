@@ -18,7 +18,7 @@ Development of the AWAG software started in 2014 with the aim of producing a too
 
 #### Use
 
-The AWAG software is an open source project [freely available for anyone to download](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid) and use.  In return, it is hoped that those using the software will provide feedback and ideas to help improve the software and develop it further. 
+The AWAG software is an open source project freely available for anyone to download and use.  In return, it is hoped that those using the software will provide feedback and ideas to help improve the software and develop it further. 
 
 PLEASE NOTE: The AWAG system is an 'enterprise' application designed for use in a multi-user environment. It is designed to run on a server with users accessing it via a web browser on their PC, laptop or mobile device. As such, it requires someone with technical knowledge to install and configure. This would usually be someone from an organisation's IT department.
 
