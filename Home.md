@@ -30,7 +30,7 @@ Version 6 of the software, largely funded by a grant received from the NC3Rs, is
 
 [Releases page](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/releases)
 
-Installation and user guides can be found in the documentation section. There is also a document explaining how to upgrade from version 4 to 5 and from version 5 to 6.
+Installation and user guides can be found in the [documentation](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/documentation) section. There is also a document explaining how to upgrade from version 4 to 5 and from version 5 to 6.
 
 If you have any questions related to the software please email awag@phe.gov.uk
 
