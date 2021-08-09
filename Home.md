@@ -26,6 +26,8 @@ PLEASE NOTE: The AWAG system is an 'enterprise' application designed for use in 
 
 #### Current Status
 
+This project is not being actively developed.
+
 Version 6 of the software, largely funded by a grant received from the NC3Rs, is now available to download from this repository:
 
 [Releases page](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/releases)
