@@ -1,12 +1,16 @@
 [[images/awag-authors-logos.png]]
 
-### Welcome to the AWAG system GitHub Wiki!
+## Welcome to the AWAG system GitHub Wiki!
 
-Update August 2021: A new [cloud based version of AWAG](https://awag.org.uk/) is now available at https://awag.org.uk/
+
+
+#### **Update August 2021**:
+
+A new [cloud based version of AWAG](https://awag.org.uk/) is now available.
 
 Please use the Contact form there to register your interest in using the system.
 
-The original enterprise version will remain available [here]([Releases page](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/releases)) for download but is no longer being actively developed.
+The original enterprise version will remain available [here](https://github.com/PublicHealthEngland/animal-welfare-assessment-grid/releases) for download but is no longer being actively developed.
 
 ***
 
