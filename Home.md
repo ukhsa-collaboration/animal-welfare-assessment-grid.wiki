@@ -59,9 +59,9 @@ If you have any questions related to the software please email awag@phe.gov.uk
 #### Technical description of the system:
 AWAG is a three-tier computer application with client and server communicating over HTTP using JSON to exchange data.
 
-The middle tier is written in Java Enterprise 7 and is hosted on Payara 5+ application container.  
+The middle tier is written in Java Enterprise 7+ and is hosted on Payara 5+ application container.  
 
-Data is stored in a relational database (PostgreSQL v12) using ORM to map to the data model.  
+Data is stored in a relational database (PostgreSQL v13) using ORM to map to the data model.  
 
 The system has been designed to provide both user authentication and authorisation. User authentication is currently provided by connecting to an LDAP-enabled directory. Authorization will use a custom, built-in Access Control List mechanism.
 
